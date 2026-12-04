@@ -1,0 +1,108 @@
+import '../models/festival.dart';
+
+const festivals = <Festival>[
+  Festival(
+    id: 'fic-2026',
+    names: {
+      'fr': 'Festival international de Carthage',
+      'en': 'Carthage International Festival',
+      'ar': 'مهرجان قرطاج الدولي',
+    },
+    descriptions: {
+      'fr': 'Le site officiel affiche la 60e édition et des rubriques de programme et billetterie. Les dates, lieux de spectacle et disponibilités ne sont pas confirmés dans cette fiche.',
+      'en': 'The official website shows the 60th edition and program and ticketing sections. Performance dates, venues and availability are not confirmed in this listing.',
+      'ar': 'يعرض الموقع الرسمي الدورة الستين وأقسام البرنامج والتذاكر. لم يتم تأكيد مواعيد العروض أو مواقعها أو توفرها في هذه البطاقة.',
+    },
+    governorate: 'Tunis',
+    location: 'Carthage — lieu à confirmer',
+    locationTranslations: {
+      'fr': 'Carthage — lieu à confirmer',
+      'en': 'Carthage — venue to be confirmed',
+      'ar': 'قرطاج — المكان قيد التأكيد',
+    },
+    startDate: null,
+    endDate: null,
+    imageAsset: 'assets/images/events/tunivibe_banner.jpg',
+    category: 'Festivals',
+    eventIds: [],
+    sourceUrl: 'https://festivaldecarthage.tn/',
+  ),
+  Festival(
+    id: 'fih-2026',
+    names: {
+      'fr': 'Festival international de Hammamet',
+      'en': 'Hammamet International Festival',
+      'ar': 'مهرجان الحمامات الدولي',
+    },
+    descriptions: {
+      'fr': 'Le ministère des Affaires culturelles a documenté en 2026 l’exposition du 60e anniversaire du festival. Les dates et la programmation du festival restent à vérifier.',
+      'en': 'The Ministry of Cultural Affairs documented the festival’s 60th-anniversary exhibition in 2026. Festival dates and program remain to be verified.',
+      'ar': 'وثّقت وزارة الشؤون الثقافية سنة 2026 معرض الذكرى الستين للمهرجان. ما تزال مواعيد المهرجان وبرنامجه بحاجة إلى التحقق.',
+    },
+    governorate: 'Nabeul',
+    location: 'Hammamet — lieu à confirmer',
+    locationTranslations: {
+      'fr': 'Hammamet — lieu à confirmer',
+      'en': 'Hammamet — venue to be confirmed',
+      'ar': 'الحمامات — المكان قيد التأكيد',
+    },
+    startDate: null,
+    endDate: null,
+    imageAsset: 'assets/images/events/tunivibe_banner.jpg',
+    category: 'Festivals',
+    eventIds: [],
+    sourceUrl: 'https://www.culture.gov.tn/?p=163119',
+  ),
+  Festival(
+    id: 'jtc-2026',
+    names: {
+      'fr': 'Journées théâtrales de Carthage',
+      'en': 'Carthage Theatre Days',
+      'ar': 'أيام قرطاج المسرحية',
+    },
+    descriptions: {
+      'fr': 'Festival de théâtre identifié dans la catégorie JTC de la billetterie Teskerti. Les dates et les lieux du festival complet restent à confirmer.',
+      'en': 'Theatre festival listed in Teskerti’s JTC category. Dates and venues for the full festival remain to be confirmed.',
+      'ar': 'مهرجان مسرحي مدرج ضمن فئة أيام قرطاج المسرحية على منصة تذاكر تيكسكرتي. ما تزال مواعيد ومواقع المهرجان كاملة قيد التأكيد.',
+    },
+    governorate: 'Tunis',
+    location: 'Lieux selon le programme, à confirmer',
+    locationTranslations: {
+      'fr': 'Lieux selon le programme, à confirmer',
+      'en': 'Venues according to the program, to be confirmed',
+      'ar': 'المواقع حسب البرنامج، قيد التأكيد',
+    },
+    startDate: null,
+    endDate: null,
+    imageAsset: 'assets/images/events/jtc_last_line.jpg',
+    category: 'Festivals',
+    eventIds: ['jtc-derniere-ligne-droite-2026'],
+    sourceUrl: 'https://teskerti.tn/category/jtc',
+  ),
+  Festival(
+    id: 'jcc-2026',
+    names: {
+      'fr': 'Journées cinématographiques de Carthage',
+      'en': 'Carthage Film Festival',
+      'ar': 'أيام قرطاج السينمائية',
+    },
+    descriptions: {
+      'fr': 'Le site officiel présente la 37e édition des JCC 2026. Les dates, les séances et les lieux précis ne sont pas confirmés ici.',
+      'en': 'The official website presents the 37th edition of JCC 2026. Dates, screenings and exact venues are not confirmed here.',
+      'ar': 'يعرض الموقع الرسمي الدورة السابعة والثلاثين لأيام قرطاج السينمائية 2026. لم يتم تأكيد التواريخ والعروض والمواقع المحددة هنا.',
+    },
+    governorate: 'Tunis',
+    location: 'Tunis — lieux à confirmer',
+    locationTranslations: {
+      'fr': 'Tunis — lieux à confirmer',
+      'en': 'Tunis — venues to be confirmed',
+      'ar': 'تونس — المواقع قيد التأكيد',
+    },
+    startDate: null,
+    endDate: null,
+    imageAsset: 'assets/images/events/jcc_2026.jpg',
+    category: 'Festivals',
+    eventIds: ['jcc-2026'],
+    sourceUrl: 'https://jcc.tn/fr',
+  ),
+];
